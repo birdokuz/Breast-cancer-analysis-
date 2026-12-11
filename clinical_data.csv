@@ -1,0 +1,48 @@
+patient,subtype,sample_id,clinic_subtype,age,sex,ER,PR,HER2,Ki67
+Basal_1,Basal,7664 - 20 / T,Basal,37,K,-,-,-,80.0
+Basal_10,Basal,21317-22T,Basal,30,K,-,-,-,90.0
+Basal_11,Basal,29528-22T,Basal,63,K,-,-,-,
+Basal_12,Basal,19248-22T,Basal,49,K,-,-,-,95.0
+Basal_13,Basal,4337-22T,Basal,64,K,-,-,-,80.0
+Basal_14,Basal,28927-22T,Basal,80,K,-,-,-,80.0
+Basal_15,Basal,1844-22T,Basal,75,K,-,-,-,80.0
+Basal_16,Basal,15390-22T,Basal,86,K,-,-,-,15.0
+Basal_2,Basal,7670 - 20 / T,Basal,34,K,-,-,-,70.0
+Basal_3,Basal,12552-20/T,Basal,58,K,-,-,-,90.0
+Basal_4,Basal,16416-22T,Basal,45,K,-,-,-,70.0
+Basal_5,Basal,24796-21T,Basal,67,K,-,-,-,20.0
+Basal_6,Basal,19756-21T,Basal,93,K,-,-,-,40.0
+Basal_7,Basal,20909-22T,Basal,48,K,-,-,-,10.0
+Basal_8,Basal,44-22T,Basal,66,K,-,-,-,80.0
+Basal_9,Basal,23930-21T,Basal,60,K,-,-,-,45.0
+HER2_1,HER2,3592-22-2B-T,HER2,52,K,-,-,+,40.0
+HER2_2,HER2,16355 - 20 / T,HER2,71,K,-,-,+,40.0
+HER2_3,HER2,12937-22T,HER2,52,K,-,-,+,65.0
+HER2_4,HER2,24698-22T,HER2,62,K,-,-,+,50.0
+HER2_5,HER2,9906-22T,HER2,59,K,-,-,+,15.0
+HER2_6,HER2,19198-21T,HER2,53,K,-,-,+,40.0
+HER2_7,HER2,10016-21T,HER2,41,K,-,-,+,70.0
+HER2_8,HER2,17370-22T,HER2,45,K,-,-,+,50.0
+LuminalA_1,LuminalA,15281-20/T,LuminalA,50,K,+,+,-,4.0
+LuminalA_10,LuminalA,7817 - 21 /T,LuminalA,42,K,+,+,-,7.0
+LuminalA_2,LuminalA,12214/T,LuminalA,51,K,+,+,-,2.0
+LuminalA_3,LuminalA,1204 - 20 / T,LuminalA,48,K,+,+,-,1.0
+LuminalA_4,LuminalA,6709-20/T,LuminalA,73,K,+,-,-,3.0
+LuminalA_5,LuminalA,7716 - 20 / T,LuminalA,36,K,+,+,-,2.0
+LuminalA_6,LuminalA,12657 - 22 / T,LuminalA,53,K,+,+,-,9.0
+LuminalA_7,LuminalA,16618 - 20 / T,LuminalA,51,K,+,+,-,12.0
+LuminalA_8,LuminalA,17501-20/T,LuminalA,44,K,+,+,-,9.0
+LuminalA_9,LuminalA,5313-21/T,LuminalA,80,K,+,+,-,11.0
+LuminalB_1,LuminalB,2545 -21 / T,LuminalB,56,K,+,+,-,15.0
+LuminalB_10,LuminalB,7090-21/T,LuminalB,48,K,+,+,-,30.0
+LuminalB_11,LuminalB,7838-21/T,LuminalB,71,K,+,+,-,15.0
+LuminalB_12,LuminalB,20634-20/T,LuminalB,51,K,+,+,-,30.0
+LuminalB_13,LuminalB,9517-20 / T,LuminalB,65,K,+,-,-,95.0
+LuminalB_2,LuminalB,3757-22/T,LuminalB,92,K,+,+,-,20.0
+LuminalB_3,LuminalB,11712 - 20 / T,LuminalB,31,K,+,-,-,70.0
+LuminalB_4,LuminalB,15534 - 20 /T,LuminalB,45,K,+,+,-,20.0
+LuminalB_5,LuminalB,16239 - 20 / T,LuminalB,36,K,+,+,-,45.0
+LuminalB_6,LuminalB,18801 - 20 / T,LuminalB,51,K,+,+,-,15.0
+LuminalB_7,LuminalB,90-21/T,LuminalB,73,K,+,-,-,60.0
+LuminalB_8,LuminalB,234 - 21 / T,LuminalB,34,K,+,+,-,27.0
+LuminalB_9,LuminalB,7028 - 20 / T,LuminalB,59,K,+,+,+,40.0
